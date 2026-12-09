@@ -3,11 +3,15 @@
 
 ResearchMind is an AI-powered multi-agent research system built using **LangChain, Python, and Streamlit**. It automates the research process using specialized AI agents that collaborate to search the web, extract relevant information, generate detailed research reports, and evaluate the final output.
 
+## 🚀 Live Demo
+
+[Multi-Agent AI Research System](https://multi-agent-ai-research-system-mqvqpkgrhjvmpygskmx6wu.streamlit.app/)
+
 ## ✨ Features
 
 - **Search Agent:** Searches for recent, reliable, and relevant information about a given research topic.
 - **Reader Agent:** Scrapes and extracts detailed content from relevant web resources.
-- **Writer Chain:** Generates structured and comprehensive research reports using the collected information.
+- **Writer Chain:** Generates structured and comprehensive research reports using the collected sources.
 - **Critic Chain:** Reviews the generated report and provides feedback on its quality.
 - **Interactive UI:** Provides a user-friendly Streamlit interface to run the research pipeline.
 - **Report Download:** Allows users to download the final research report in Markdown format.
@@ -122,4 +126,3 @@ Khushi Kumari Singh
 
 - GitHub: [KhushiKumariSingh](https://github.com/KhushiKumariSingh)
 - LinkedIn: [Khushi Kumari Singh](https://www.linkedin.com/in/khushi-kumari-singh-7252a7322/)
-
